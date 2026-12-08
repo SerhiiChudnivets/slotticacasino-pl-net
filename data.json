@@ -1,0 +1,168 @@
+{
+  "name": "slotticacasino-pl.net",
+  "site_name": "Slottica Casino: Gry Online, Bonusy i Płatności w zł",
+  "html_head": "<link rel=\"canonical\" href=\"https://luckytony.pl/\">",
+  "template": "tupchiy",
+  "language_code": "pl",
+  "allow_indexing": false,
+  "redirect_404s_to_homepage": false,
+  "use_www_version": false,
+  "breadcrumbs": true,
+  "content": "<p></p>",
+  "pages": [],
+  "faq_schema": null,
+  "seo_description": "Wejdź do Slottica. Odkryj ponad 6 000 gier, bonusy bez depozytu i premię 200% do 860 zł na start. Szybkie wpłaty BLIK oraz pełna obsługa w złotych.",
+  "redirect_site": null,
+  "hero_title": "LuckyTony Casino",
+  "hero_subtitle": "Bonus powitalny",
+  "hero_badge": "LuckyTony Casino – Graj w automaty online",
+  "cta_text": "Graj teraz",
+  "tagline": "5 zł za każde 650 zł obrotu do 4 000 zł",
+  "features_list": null,
+  "footer_text": "© 2026 LuckyTony Casino. Wszelkie prawa zastrzeżone.",
+  "popup_text": "Bonus 5 zł za każde 650 zł obrotu do 4 000 zł",
+  "faq_title": "FAQ",
+  "login_text": "Logowanie",
+  "register_text": " Zarejestruj się",
+  "slots_title": "Najpopularniejsze gry na automatach w LuckyTony",
+  "bonus_title": "LuckyTony – Odbierz bonus powitalny i cotygodniowe bonusy",
+  "get_bonus_btn_text": "Grać",
+  "redirect_link": "/play/",
+  "home_name": "Slottica Casino",
+  "subdomains": null,
+  "accent_color": "#d4af37",
+  "main_background": "#0a0033",
+  "secondary_background": "#0f0141",
+  "button_background": "#008cff",
+  "button_text_color": "#ffffff",
+  "text_color": "#ffffff",
+  "color_highlight_text": "#ffffff",
+  "color_main_btn_text": "#ffffff",
+  "cta_background": "#19cc61",
+  "logo": null,
+  "popup_logo": null,
+  "main_background_img": null,
+  "header_menu": [
+    {
+      "link": "/play/",
+      "label": "Kasyno",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Promocje",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Na żywo",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Sloty",
+      "submenu": [],
+      "openInNewTab": false
+    }
+  ],
+  "footer_menu": [
+    {
+      "link": "/play/",
+      "label": " O nas",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Polityka prywatności",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Polityka cookies",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Odpowiedzialna",
+      "submenu": [],
+      "openInNewTab": false
+    }
+  ],
+  "footer_images": [
+    {
+      "link": "/play/",
+      "image": "/uploads/29ad6e8e1fc087f97738038aa420f4ea.svg",
+      "image_alt": "18+"
+    }
+  ],
+  "Slots": [
+    {
+      "link": "/play/",
+      "logo": "/uploads/266f409efeba053bbeb20e8ae5943918.webp",
+      "name": "Sea of Spirits",
+      "Name": "Sea of Spirits",
+      "logo_alt": "sea of spirits"
+    },
+    {
+      "link": "/play/",
+      "logo": "/uploads/498dbf89ecad9e8a4c63a2acc87cb117.webp",
+      "name": "Penalty Shoot",
+      "Name": "Penalty Shoot",
+      "logo_alt": "Penalty Shoot"
+    },
+    {
+      "link": "/play/",
+      "logo": "/uploads/672a04bafac82bac397c4e5bb773a89f.webp",
+      "name": "Big Bass Bonanza",
+      "Name": "Big Bass Bonanza",
+      "logo_alt": "Big Bass Bonanza"
+    },
+    {
+      "link": "/play/",
+      "logo": "/uploads/70515c2c284155bd77b70fbf7da5f44d.webp",
+      "name": "Aviatrix",
+      "Name": "Aviatrix",
+      "logo_alt": "Aviatrix"
+    },
+    {
+      "link": "/play/",
+      "logo": "/uploads/6d947639dc178568b5f2352d5797a08c.webp",
+      "name": "Wild Spin",
+      "Name": "Wild Spin",
+      "logo_alt": "wild spin"
+    }
+  ],
+  "Bonuses": [
+    {
+      "link": "/play/",
+      "logo": "/uploads/98241f1812efc8a6811f8148ac859125.webp",
+      "name": "Weekendowy Reload 50% do kwoty 1 000 zł ",
+      "Name": "Weekendowy Reload 50% do kwoty 1 000 zł "
+    },
+    {
+      "link": "/play/",
+      "logo": "/uploads/cc6130da8aedcb3afe4aeb9c04188842.webp",
+      "name": "Cotygodniowy Cashback przyznajemy do 15%",
+      "Name": "Cotygodniowy Cashback przyznajemy do 15%"
+    },
+    {
+      "link": "/play/",
+      "logo": "/uploads/57b6dc96dbbc0042adee69cf3a428d87.webp",
+      "name": "Welcome Bonus 5 zł za każde 650 zł obrotu, do 4 000 zł",
+      "Name": "Welcome Bonus 5 zł za każde 650 zł obrotu, do 4 000 zł"
+    }
+  ],
+  "Reviews": null,
+  "FAQ": [],
+  "url": "slotticacasino-pl.net",
+  "_generated_at": "2026-12-08T14:09:19.648Z",
+  "_version": "1.0.0",
+  "_last_deploy": "2026-12-08T14:09:25.074Z",
+  "_deploy_trigger": "z29v7"
+}
