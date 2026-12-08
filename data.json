@@ -310,8 +310,8 @@
   },
   "header_menu": [
     {
-      "link": "/play/",
-      "label": "Gry",
+      "link": "/app/",
+      "label": "Aplikacja",
       "submenu": [],
       "openInNewTab": false
     },
@@ -402,11 +402,6 @@
     },
     {
       "link": "/play/",
-      "image": "/uploads/6e4898443d8c7a6d3f85c8c699adf4b8.svg",
-      "image_alt": "visa"
-    },
-    {
-      "link": "/play/",
       "image": "/uploads/767309a1bb8da0f68e987f277a6ebbf1.webp",
       "image_alt": "bitcoin"
     },
@@ -414,6 +409,11 @@
       "link": "/play/",
       "image": "/uploads/57286ff731a9289683de8b4742a326db.svg",
       "image_alt": "mifinity"
+    },
+    {
+      "link": "",
+      "image": "/uploads/0df6baa1669725275040d7f4782ccb60.webp",
+      "image_alt": "visa"
     }
   ],
   "Slots": [
@@ -492,8 +492,8 @@
     }
   ],
   "url": "slotticacasino-pl.net",
-  "_generated_at": "2026-12-08T16:40:41.008Z",
+  "_generated_at": "2026-12-08T16:51:04.212Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-08T16:40:41.710Z",
-  "_deploy_trigger": "w69ema"
+  "_last_deploy": "2026-12-08T16:51:04.933Z",
+  "_deploy_trigger": "4jx0ll"
 }
