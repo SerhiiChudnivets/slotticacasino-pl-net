@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"1y-cOhF9sMGQkRCro2YtD0O3xXZYe0WHiuVGdNJGBSs\" />\n<link rel=\"canonical\" href=\"https://slotticacasino-pl.net/\">",
   "template": "tupchiy",
   "language_code": "pl",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
@@ -492,8 +492,8 @@
     }
   ],
   "url": "slotticacasino-pl.net",
-  "_generated_at": "2026-12-09T09:47:00.130Z",
+  "_generated_at": "2026-12-09T09:52:40.721Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-09T09:47:00.862Z",
-  "_deploy_trigger": "jc080k"
+  "_last_deploy": "2026-12-09T09:52:41.486Z",
+  "_deploy_trigger": "mc03jj"
 }
